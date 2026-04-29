@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projects - Codefolio</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="projects.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=poppins:wght@400;700&display=swap" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+  </head>
+
+  <body>
+    <video autoplay muted loop id="bg-video">
+      <source src="Untitled (2).mp4" type="video/mp4" />
+    </video>
+  <header>
+      <nav class="glow-nav">
+        <div class="left">Code-Folio</div>
+        <div class="right">
+          <ul>
+            <li><a href="index.html"> <i class="fa-solid fa-house"></i> Home </a></li>
+            <li><a href="projects.html"><i class="fa-solid fa-briefcase"></i> Projects</a></li>
+            <li><a href="about.html"><i class="fa-solid fa-user"></i> About Me</a></li>
+            <li><a href="contact.html"><i class="fa-solid fa-phone"></i> Contact</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="projects-section">
+        <h2 class="sub-title">My <span>Projects</span></h2>
+
+        <div class="project-filters">
+          <button onclick="filterProjects('all')">All</button>
+          <button onclick="filterProjects('web')">Web Design</button>
+          <button onclick="filterProjects('python')">Creativity</button>
+          <button onclick="filterProjects('design')">UI / UX</button>
+        </div>
+<div class="projects-container">
+
+<div class="project-card web">
+<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80">
+<div class="project-info">
+<h3>Portfolio Website</h3>
+<p>Personal portfolio built using HTML CSS JS</p>
+</div>
+</div>
+
+<div class="project-card python">
+<img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=800&q=80">
+<div class="project-info">
+<h3>Automation Tool</h3>
+<p>Python script to automate tasks</p>
+</div>
+</div>
+
+<div class="project-card design">
+<img src="https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?auto=format&fit=crop&w=800&q=80">
+<div class="project-info">
+<h3>UI Design</h3>
+<p>Modern UI concept using Figma</p>
+</div>
+</div>
+
+<div class="project-card web">
+<img src="https://images.unsplash.com/photo-1559028012-481c04fa702d?auto=format&fit=crop&w=800&q=80">
+<div class="project-info">
+<h3>E-Commerce Website</h3>
+<p>Responsive online store built with HTML CSS JavaScript</p>
+</div>
+</div>
+
+<div class="project-card web">
+<img src="https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?auto=format&fit=crop&w=800&q=80">
+<div class="project-info">
+<h3>Personal Blog</h3>
+<p>Modern blog layout with responsive design</p>
+</div>
+</div>
+
+<div class="project-card python">
+<img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=80">
+<div class="project-info">
+<h3>Weather App</h3>
+<p>Python project fetching live weather data using API</p>
+</div>
+</div>
+
+<div class="project-card python">
+<img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=800&q=80">
+<div class="project-info">
+<h3>Password Generator</h3>
+<p>Secure random password generator built in Python</p>
+</div>
+</div>
+
+<div class="project-card design">
+<img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7?auto=format&fit=crop&w=800&q=80" alt="Cinematic Video Editing">
+
+<div class="project-info">
+<h3>Cinematic Video Editing</h3>
+<p>Professional cinematic video edit with color grading, transitions and storytelling</p>
+</div>
+</div>
+
+<div class="project-card design">
+<img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=800&q=80">
+<div class="project-info">
+<h3>YouTube Editing</h3>
+<p>High quality YouTube content editing with transitions</p>
+</div>
+</div>
+
+</div>
+    </main>
+    <hr />
+    <footer>
+      <p>&copy; 2026 Code-folio. All rights reserved.</p>
+    </footer>
+
+    <script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
